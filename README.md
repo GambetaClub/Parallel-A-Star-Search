@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/icon.svg" width="96" height="96" alt="Parallel-A-Star-Search icon"></p>
+
 <div align="center">
 
 # Parallel A* Search
